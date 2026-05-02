@@ -1,0 +1,105 @@
+body {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.signup-container {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 45px;
+    width: 100%;
+    max-width: 400px;
+}
+.signup-container h2 {
+    font-size: 1.5rem; 
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px; 
+}
+.signup-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px; 
+    font-size: 0.9rem; 
+}
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 8px; 
+    font-size: 0.9rem; 
+    transition: border-color 0.3s;
+}
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+    outline: none;
+}
+.form-label {
+    font-weight: 500;
+    color: #333;
+    font-size: 0.9rem; 
+}
+.form-check-label {
+    font-size: 0.85rem;
+    color: #666;
+}
+.form-check-input {
+    margin-top: 3px;
+}
+.btn-signup {
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    padding: 10px; 
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem; 
+    transition: background-color 0.3s;
+    width: 100%;
+}
+.btn-signup:hover {
+    background-color: #0056b3;
+}
+.login-link {
+    text-align: center;
+    margin-top: 15px; 
+    font-size: 0.85rem; 
+}
+.login-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+.login-link a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 576px) {
+    .signup-container {
+        padding: 15px; 
+        margin: 15px; 
+        max-width: 90%; 
+    }
+    .signup-container h2 {
+        font-size: 1.25rem;
+    }
+    .signup-container p {
+        font-size: 0.8rem; 
+    }
+    .form-control {
+        font-size: 0.85rem; 
+        padding: 6px;
+    }
+    .form-label {
+        font-size: 0.85rem; 
+    }
+    .btn-signup {
+        padding: 8px; 
+        font-size: 0.85rem; 
+    }
+}
